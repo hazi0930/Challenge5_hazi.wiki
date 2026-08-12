@@ -1,1 +1,10 @@
-Welcome to the Challenge5_hazi wiki!
+# Challenge5_hazi Wiki
+
+이 Wiki는 `Challenge5_hazi` 프로젝트의 기획, AI 작업 지침, 디자인 및 코드 작업 기준을 정리하는 공간입니다.
+
+## 문서 목록
+
+- [AI 작업 지침서](AI-작업-지침서.md)
+- [기획 작업 지침](AI-작업-지침서/기획-작업-지침.md)
+- [디자인 작업 지침](AI-작업-지침서/디자인-작업-지침.md)
+- [코드 작업 지침](AI-작업-지침서/코드-작업-지침.md)
